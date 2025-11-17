@@ -1,0 +1,119 @@
+💱 Conversor de Moedas em Java
+
+
+
+
+
+
+Aplicação de console desenvolvida em Java 17, que realiza conversões de moedas utilizando taxas atualizadas em tempo real fornecidas pela ExchangeRate API.
+
+O projeto foi desenvolvido com o objetivo de praticar:
+
+Requisições HTTP com HttpClient
+
+Manipulação de JSON usando org.json
+
+Lógica de programação
+
+Menu interativo via console
+
+Boas práticas em estrutura de projeto Java
+
+✨ Funcionalidades
+
+✔ 6 opções de conversão
+✔ Taxas obtidas online (API)
+✔ Conversão imediata
+✔ Menu simples e prático
+✔ Tratamento básico de erros
+
+🧮 Moedas Disponíveis
+Opção	Conversão
+1	USD → BRL
+2	BRL → USD
+3	EUR → BRL
+4	BRL → EUR
+5	USD → EUR
+6	EUR → USD
+🛠 Tecnologias Utilizadas
+
+Java 17
+
+HttpClient (requisições HTTP)
+
+org.json (leitura do JSON)
+
+ExchangeRate API
+
+IntelliJ IDEA
+
+📦 Estrutura do Projeto
+conversorMoedas/
+│── src/
+│    ├── Main.java
+│    ├── HttpService.java
+│    └── Conversor.java
+│── libs/
+│    └── json-20231013.jar
+└── README.md
+
+🔑 Configurando a API Key
+
+Edite o arquivo HttpService.java, substituindo pela sua chave:
+
+private static final String API_KEY = "SUA_API_KEY_AQUI";
+
+
+Acesse para gerar uma chave gratuita:
+https://www.exchangerate-api.com/
+
+▶️ Como Executar
+1. Compile o projeto
+
+Windows:
+
+javac -cp libs/json-20231013.jar src\*.java -d out
+
+
+Linux/Mac:
+
+javac -cp libs/json-20231013.jar src/*.java -d out
+
+2. Execute
+
+Windows:
+
+java -cp "out;libs/json-20231013.jar" Main
+
+
+Linux/Mac:
+
+java -cp "out:libs/json-20231013.jar" Main
+
+📌 Exemplo de Uso
+=== CONVERSOR DE MOEDAS ===
+1 - USD → BRL
+2 - BRL → USD
+3 - EUR → BRL
+4 - BRL → EUR
+5 - USD → EUR
+6 - EUR → USD
+0 - Sair
+Escolha uma opção: 4
+Digite o valor: 50
+
+Resultado: 8.12 EUR
+
+🧾 .gitignore recomendado
+
+Crie um .gitignore e coloque:
+
+/out/
+/libs/
+/*.iml
+.idea/
+
+🤝 Como Contribuir
+
+Pull Requests e sugestões são bem-vindas!
+Você pode melhorar o projeto adicionando mais moedas, interface gráfica ou novos serviços.
